@@ -1,0 +1,12 @@
+{
+  "visual_qa": "pass",
+  "qa_note": "Martin's theatrical painterly identity, bowler, face paint, proportions, palette, attached red accordion, state motion, scale, baseline, and clean silhouette remain consistent across all rows.",
+  "direction_semantics": "000 pass clear up gaze; 022.5 warning subtle but correct up-right bias; 045 pass clear up-right turn; 067.5 pass clear up-right profile; 090 pass unmistakable right profile; 112.5 warning subtle but ordered down-right transition; 135 pass clear down-right gaze; 157.5 pass down-right before cardinal; 180 pass unmistakable bowed down gaze; 202.5 warning subtle but correct down-left bias; 225 pass clear down-left turn; 247.5 pass clear down-left profile; 270 pass unmistakable left profile; 292.5 pass clear up-left transition; 315 pass clear up-left gaze; 337.5 warning subtle but correct up-left closure",
+  "review_warnings": [
+    "waiting stable-slots accepted because playback is stable and unclipped",
+    "intermediate blind-axis uncertainties accepted after labeled normal-size review confirmed intended quadrants without reversal",
+    "continuity outliers at 157.5->180, 202.5->225, 247.5->270, and 315->337.5 accepted as natural yaw changes without visible snaps or scale pops"
+  ],
+  "repair_rows": "none",
+  "repair_notes": "none"
+}

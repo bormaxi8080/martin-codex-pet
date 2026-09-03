@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "directions": [
+    {"degree":"000","expected":"up","verdict":"pass","observed":"Frontal planted pose with gaze and chin lifted.","horizontal_evidence":"n/a","vertical_evidence":"Pupils aim upward and the raised chin exposes more face beneath the brim.","reason":"Up cardinal is unmistakable at normal pet size."},
+    {"degree":"022.5","expected":"up-right","verdict":"warning","observed":"Near-frontal upward gaze beginning toward screen-right.","horizontal_evidence":"Pupils, nose, and face shift slightly toward screen-right.","vertical_evidence":"Raised pupils and chin clearly retain the upward component.","reason":"Correct quadrant and loop progression, but the horizontal cue is subtle."},
+    {"degree":"045","expected":"up-right","verdict":"pass","observed":"Clear three-quarter up-right head turn.","horizontal_evidence":"Nose, pupils, moustache center, and head turn toward screen-right.","vertical_evidence":"Eyes and chin remain visibly elevated.","reason":"Both diagonal axes are readable and advance naturally."},
+    {"degree":"067.5","expected":"up-right","verdict":"pass","observed":"Near-profile right pose with a remaining upward lift.","horizontal_evidence":"Strong screen-right facial profile and shoulder yaw.","vertical_evidence":"Lifted chin and upward eye line preserve the up component.","reason":"Correct quadrant and smooth approach to the right cardinal."},
+    {"degree":"090","expected":"right","verdict":"pass","observed":"Strong screen-right profile.","horizontal_evidence":"Nose, pupils, moustache, head, and upper torso unmistakably face screen-right.","vertical_evidence":"n/a","reason":"Right cardinal is unmistakable."},
+    {"degree":"112.5","expected":"down-right","verdict":"warning","observed":"Right-facing profile beginning the downward arc.","horizontal_evidence":"Nose, face, and torso remain strongly directed screen-right.","vertical_evidence":"Pupils and chin begin to lower, though the down cue is modest.","reason":"Correct quadrant in the ordered loop, but the vertical component is subtle at normal size."},
+    {"degree":"135","expected":"down-right","verdict":"pass","observed":"Three-quarter down-right pose.","horizontal_evidence":"Face, nose, and visible cheek orientation remain screen-right.","vertical_evidence":"Lower eye line and tucked chin provide a readable downward component.","reason":"Both axes read correctly without reversal."},
+    {"degree":"157.5","expected":"down-right","verdict":"pass","observed":"Mostly downward pose retaining a screen-right turn.","horizontal_evidence":"Nose and facial plane remain displaced toward screen-right.","vertical_evidence":"Chin tuck, lowered gaze, and lowered brim dominate the pose.","reason":"Correct final down-right step before the down cardinal."},
+    {"degree":"180","expected":"down","verdict":"pass","observed":"Frontal bowed pose looking into the accordion.","horizontal_evidence":"n/a","vertical_evidence":"Pupils, chin, face, and hat brim all aim distinctly downward.","reason":"Down cardinal is unmistakable."},
+    {"degree":"202.5","expected":"down-left","verdict":"warning","observed":"Mostly downward pose beginning toward screen-left.","horizontal_evidence":"Nose and facial plane shift slightly screen-left, with the opposite cheek/ear becoming more visible.","vertical_evidence":"Deep chin tuck and lowered eyes clearly preserve down.","reason":"Correct quadrant and progression, but the horizontal component is subtle."},
+    {"degree":"225","expected":"down-left","verdict":"pass","observed":"Clear three-quarter down-left pose.","horizontal_evidence":"Nose, moustache center, and head turn toward screen-left.","vertical_evidence":"Lowered eyes and chin retain a clear downward aim.","reason":"Both diagonal axes are readable."},
+    {"degree":"247.5","expected":"down-left","verdict":"pass","observed":"Near-profile left pose with remaining downward tuck.","horizontal_evidence":"Strong screen-left facial profile and torso yaw.","vertical_evidence":"Chin and eye line remain below level.","reason":"Correct quadrant and smooth approach to the left cardinal."},
+    {"degree":"270","expected":"left","verdict":"pass","observed":"Strong screen-left profile.","horizontal_evidence":"Nose, pupils, moustache, head, and upper torso unmistakably face screen-left.","vertical_evidence":"n/a","reason":"Left cardinal is unmistakable."},
+    {"degree":"292.5","expected":"up-left","verdict":"pass","observed":"Left-facing profile beginning to lift.","horizontal_evidence":"Nose, face, and torso remain strongly directed screen-left.","vertical_evidence":"Chin and eye line lift above the level left pose.","reason":"Correct up-left quadrant and orderly transition."},
+    {"degree":"315","expected":"up-left","verdict":"pass","observed":"Clear three-quarter up-left pose.","horizontal_evidence":"Nose and facial plane remain turned screen-left, with the screen-right ear more exposed.","vertical_evidence":"Raised eyes and chin clearly supply the upward component.","reason":"Both axes are readable and identity remains stable."},
+    {"degree":"337.5","expected":"up-left","verdict":"warning","observed":"Near-frontal upward pose retaining a slight screen-left bias.","horizontal_evidence":"Pupils, nose, and facial plane remain slightly displaced screen-left.","vertical_evidence":"Raised gaze and chin strongly indicate up.","reason":"Correct final quadrant and smooth closure to 000, but the horizontal cue is subtle."}
+  ],
+  "continuity": {
+    "verdict": "warning",
+    "reviewed_warnings": [
+      "157.5->180 diff is a local outlier (3097 pixels vs neighbor average 1246)",
+      "202.5->225 diff is a local outlier (1632 pixels vs neighbor average 1106)",
+      "247.5->270 diff is a local outlier (3316 pixels vs neighbor average 1271)",
+      "315->337.5 diff is a local outlier (2053 pixels vs neighbor average 1302)"
+    ],
+    "reason": "All metric warnings were visually reviewed. The larger differences coincide with natural profile-to-frontal yaw and perspective changes; no conspicuous snap, reversal, registration jump, scale pop, identity drift, clipping, holes, whole-sprite rotation, or broken accordion attachment/handedness is visible."
+  },
+  "repair_rows": "none",
+  "repair_note": "none"
+}

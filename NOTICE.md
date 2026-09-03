@@ -1,0 +1,17 @@
+# Notice and attribution
+
+`Martin` is an independent fan-made animated character for Codex Desktop. It is a stylized interpretation inspired by the public stage persona of British musician Martyn Jacques of The Tiger Lillies.
+
+This project is not affiliated with, endorsed by, sponsored by, or produced by Martyn Jacques, The Tiger Lillies, their representatives, or OpenAI.
+
+The source photograph used as visual reference is not included in this repository. The packaged images are newly created pet artwork and QA previews.
+
+Names, likenesses, trademarks, and other third-party rights remain with their respective owners. No license for commercial exploitation of a real person's likeness or third-party marks is implied. Review applicable permissions before public or commercial redistribution.
+
+Reference links:
+
+- https://www.tigerlillies.com/martyn-jaques
+- https://en.wikipedia.org/wiki/Martyn_Jacques
+- https://ru.wikipedia.org/wiki/The_Tiger_Lillies
+- https://www.tigerlillies.com/
+
