@@ -4,6 +4,8 @@
 
 This project is not affiliated with, endorsed by, sponsored by, or produced by Martyn Jacques, The Tiger Lillies, their representatives, or OpenAI.
 
+Martin’s gestures and reactions are fictional. The humor is theatrical and carries no discriminatory message. The creator intends no offense to the performer or any other person and believes the original artwork respects third-party copyrights.
+
 The source photograph used as visual reference is not included in this repository. The packaged images are newly created pet artwork and QA previews.
 
 Names, likenesses, trademarks, and other third-party rights remain with their respective owners. No license for commercial exploitation of a real person's likeness or third-party marks is implied. Review applicable permissions before public or commercial redistribution.

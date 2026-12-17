@@ -164,6 +164,8 @@ martin-codex-pet-en/
 
 ## Publishing and Rights
 
-This project is unofficial fan art inspired by the public stage persona of a real person. Before commercial use, redistribution, or publication under an open-source license, independently review the rights associated with the name, likeness, trademarks, and derivative material. See [`NOTICE.md`](NOTICE.md) for additional attribution and rights information.
+Martin is a fictional fan-art character inspired by Martyn Jacques’s stage persona. His exaggerated expressions and antics are playful inventions. They make no claims about the musician’s private life, conduct or opinions.
+
+The character is intended as a tribute. The project rejects discrimination and aims to avoid ridicule, personal insult or infringement of anyone’s rights. See [the attribution and rights notice](NOTICE.md).
 
 The [MIT License](scripts/LICENSE) covers only the shell and PowerShell installers in `scripts/`. It grants no rights to the character, name, likeness, sprite sheet, previews or other artwork.
