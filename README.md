@@ -165,3 +165,5 @@ martin-codex-pet-en/
 ## Publishing and Rights
 
 This project is unofficial fan art inspired by the public stage persona of a real person. Before commercial use, redistribution, or publication under an open-source license, independently review the rights associated with the name, likeness, trademarks, and derivative material. See [`NOTICE.md`](NOTICE.md) for additional attribution and rights information.
+
+The [MIT License](scripts/LICENSE) covers only the shell and PowerShell installers in `scripts/`. It grants no rights to the character, name, likeness, sprite sheet, previews or other artwork.
