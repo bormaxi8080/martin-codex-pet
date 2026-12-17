@@ -164,6 +164,8 @@ martin-codex-pet-en/
 
 ## Publishing and Rights
 
+The maintainer confirms that Martyn Jacques authorized the use of his likeness for this character and that the rights holders authorized the use of the reference photographs to create the published artwork. To the best of the maintainer’s knowledge, this use complies with the agreed terms and infringes no copyright, likeness, privacy or other third-party rights. These permissions do not authorize others to reuse the likeness or photographs.
+
 Martin is a fictional fan-art character inspired by Martyn Jacques’s stage persona. His exaggerated expressions and antics are playful inventions. They make no claims about the musician’s private life, conduct or opinions.
 
 The character is intended as a tribute. The project rejects discrimination and aims to avoid ridicule, personal insult or infringement of anyone’s rights. See [the attribution and rights notice](NOTICE.md).
